@@ -28,9 +28,7 @@ title = 'BiliMusic新鲜出炉!'
 
 这个项目完全开源，欢迎你试用、反馈、甚至贡献代码。
 
-- GitHub 仓库：[https://github.com/By-chi/BiliMusic]
+- [GitHub 仓库](https://github.com/By-chi/BiliMusic)
 - 邮件：by.chi@outlook.com
 
 如果你觉得有帮助，别吝啬一颗 ⭐ Star，这对我很重要 ❤️
-
-*感谢你读到这里，愿 [软件名称] 能为你带来一点点便利。*
